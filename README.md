@@ -121,7 +121,10 @@ SmartPrep follows a client-server architecture.
 
 ## 👩‍💻 Developer
 
-**Pratiksha Rohidas Titkare**
+**Pratiksha Titkare**
+**Diksha Thakar**
+**Pranoti Nule**
+**Chaitali Banmare**
 
 M.Sc. Computer Science Graduate
 
